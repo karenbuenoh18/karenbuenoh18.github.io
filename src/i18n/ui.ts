@@ -264,7 +264,7 @@ export const ui = {
     'hero.eyebrow': 'Universe of Mel — Tecnología',
     'hero.roles': 'Cloud Engineer · DevOps Engineer · Platform Engineer · Soluciones de IA',
     'hero.lead':
-      'Construyo infraestructura cloud escalable, automatización y productos digitales inteligentes.',
+      'Manejo infraestructura cloud escalable, automatización y productos digitales inteligentes.',
     'hero.cta.primary': 'Ver mis proyectos',
     'hero.cta.secondary': 'Descubrir el universo',
     'hero.scroll': 'Explora',
